@@ -14,7 +14,7 @@ Under the hood, the program makes use of [pymobiledevice3](https://github.com/do
 - Restore from both unencrypted and encrypted backups
 - Change, enable or disable the backup encryption password
 
-*Tested on iPhone SE 2 and iPhone 5S*
+*Tested on iPhone 16e*
 
 
 ## Pre-requisite
